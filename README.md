@@ -25,11 +25,11 @@
   ## 😃 About me
   <img align="right" alt="GIF" src="Images/Gif_GameDev.gif" width="300px"/>
   
-  I am Charles-Antoine BOULANGER, a game programmer at Behaviour interactive in Montreal. Graduated in 2024 from a double degree in computer engineering at EILCO (École d'Ingénieurs du Littoral-Côte-d'Opale) and a master’s degree in computer science and video games at the University of Sherbrooke.
+  I am Charles-Antoine BOULANGER, a tools and gameplay programmer, I have worked for three years at Behaviour Interactive in Montreal. Graduated in 2024 from a double degree in computer engineering at EILCO (École d'Ingénieurs du Littoral-Côte-d'Opale) and a master’s degree in computer science and video games at the University of Sherbrooke.
   
   - 🎮 Passionate about science and video games, whether playing them.
   - 😉 Or coding them.
-  - 🖥️ Currently my personal project is an Influence Map system on Unreal Engine.
+  - 🖥️ Currently my personal project is a survival RPG built using Unreal Engine.
   - 👨‍💻 Most of my projects are available on Github.
   - 📝 Checkout my <a href="https://drive.google.com/file/d/1v7Dg21SVul3Kdfn3tlQMKIYJu7XL4L2B/view?usp=drive_link">resume</a>.
   - 🎯 When I am free, I do archery.
@@ -88,8 +88,6 @@
     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BOULANGER-Charles-Antoine&theme=discord_old_blurple">
     &emsp;
     <img src="https://github-readme-stats.vercel.app/api?username=BOULANGER-Charles-Antoine&count_private=true&show_icons=true&theme=discord_old_blurple"> <br><br>
-    <!-- Github Profile Trophy -->
-    <img src="https://github-profile-trophy.vercel.app/?username=BOULANGER-Charles-Antoine&theme=discord&margin-w=30"><br><br>
     <!-- Pinned Repositories -->
     <a href="https://github.com/BOULANGER-Charles-Antoine/Need_For_Ski">
       <img src="https://github-readme-stats.vercel.app/api/pin/?username=BOULANGER-Charles-Antoine&repo=Need_For_Ski&theme=discord_old_blurple&show_owner=true" />
