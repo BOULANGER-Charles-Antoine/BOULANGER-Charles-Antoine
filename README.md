@@ -3,9 +3,8 @@
 <!-- Source
   - Gif : https://storyset.com
   - Markdown badge : https://github.com/Ileriayo/markdown-badges
-  - Stats Github/Most used languages/Pinned repo : https://github.com/anuraghazra/github-readme-stats
-  - Github profile trophy : https://github.com/ryo-ma/github-profile-trophy
-  - Visitor counter : https://flagcounter.com
+  - Stats Github/Most used languages/Pinned repo : https://github.com/stats-organization/github-stats-extended
+  - Visitor counter : https://github.com/ChanMeng666/github-visitor-counter
   - Emoji : https://emojipedia.org
 -->
 
@@ -31,7 +30,7 @@
   - 😉 Or coding them.
   - 🖥️ Currently my personal project is a survival RPG built using Unreal Engine.
   - 👨‍💻 Most of my projects are available on Github.
-  - 📝 Checkout my <a href="https://drive.google.com/file/d/1v7Dg21SVul3Kdfn3tlQMKIYJu7XL4L2B/view?usp=drive_link">resume</a>.
+  - 📝 Checkout my <a href="Resume.pdf">resume</a>.
   - 🎯 When I am free, I do archery.
   <br>
  
@@ -43,9 +42,9 @@
   ![Unreal Engine](https://img.shields.io/badge/unrealengine-★★★★-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white)
   
   ![C](https://img.shields.io/badge/c-★★★★-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-  ![C#](https://img.shields.io/badge/c%23-★★-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
   ![C++](https://img.shields.io/badge/c++-★★★★-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
   
+  ![C#](https://img.shields.io/badge/c%23-★★-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
   ![Java](https://img.shields.io/badge/java-★★★-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
   ![Python](https://img.shields.io/badge/python-★-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 
@@ -66,47 +65,41 @@
   ![Microsoft PowerPoint](https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?style=flat&logo=microsoft-powerpoint&logoColor=white)
 
   ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=flat&logo=jira&logoColor=white)
+  
   ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat&logo=notion&logoColor=white)
   ![Obsidian](https://img.shields.io/badge/Obsidian-%23483699.svg?style=flat&logo=obsidian&logoColor=white)
 
 ---
 
-## 📝 IDEs / Editors / Game Engines
+## 📝 IDEs / Editors
 
   ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=flat&logo=visual-studio&logoColor=white)
   ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=flat&logo=visual-studio-code&logoColor=white)
   
   ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?style=flat&logo=intellij-idea&logoColor=white)
   ![Rider](https://img.shields.io/badge/Rider-000000.svg?style=flat&logo=Rider&logoColor=white&color=black&labelColor=crimson)
+  ![CLion](https://img.shields.io/badge/CLion-%23000.svg?style=flat&logo=clion&logoColor=white)
 
 ---
 
 ## 📈 Github Statistics
 
-  <div align="center">
-    <!-- Favorite languages and Github stats -->
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BOULANGER-Charles-Antoine&theme=discord_old_blurple">
-    &emsp;
-    <img src="https://github-readme-stats.vercel.app/api?username=BOULANGER-Charles-Antoine&count_private=true&show_icons=true&theme=discord_old_blurple"> <br><br>
-    <!-- Pinned Repositories -->
-    <a href="https://github.com/BOULANGER-Charles-Antoine/Need_For_Ski">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=BOULANGER-Charles-Antoine&repo=Need_For_Ski&theme=discord_old_blurple&show_owner=true" />
-    </a>
-    &emsp;
-    <a href="https://github.com/BOULANGER-Charles-Antoine/Cryptage_SDES">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=BOULANGER-Charles-Antoine&repo=Cryptage_SDES&theme=discord_old_blurple&show_owner=true" />
-    </a><br>
-    <!--<a href="https://github.com/BOULANGER-Charles-Antoine/Whiteout">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=BOULANGER-Charles-Antoine&repo=Whiteout&theme=discord_old_blurple&show_owner=true" />
-    </a>-->
-    &emsp;
-    <a href="https://github.com/BOULANGER-Charles-Antoine/Spider-Solitaire">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=BOULANGER-Charles-Antoine&repo=Spider-Solitaire&theme=discord_old_blurple&show_owner=true" />
-    </a><br>
-  </div>
+<!-- Favorite languages and Github stats -->
+![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=BOULANGER-Charles-Antoine&show_icons=true&theme=dark_github)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=BOULANGER-Charles-Antoine&show_icons=true&theme=dark_github)
+<!-- [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=BOULANGER-Charles-Antoine&show=contributions,all_time_contribs,reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_authored,prs_commented,prs_reviewed,issues_authored,issues_commented)](https://github.com/stats-organization/github-stats-extended) -->
+
+---
+
+<!-- Pinned repository -->
+![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=BOULANGER-Charles-Antoine&repo=Need_For_Ski&show_icons=true&theme=dark_github)
+![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=BOULANGER-Charles-Antoine&repo=Cryptage_SDES&show_icons=true&theme=dark_github)
+
+![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=BOULANGER-Charles-Antoine&repo=Spider-Solitaire&show_icons=true&theme=dark_github)
 
  ---
 
 <!-- Visitor counter -->
 <div align="center">
+  <img src="https://github-visitor-counter-tau.vercel.app/api?username=BOULANGER-Charles-Antoine&theme=github_dark&displayMode=topCountries&showlabels=true&size=large&columns=5&maxflags=30" alt="Visitor Counter">
 </div>
