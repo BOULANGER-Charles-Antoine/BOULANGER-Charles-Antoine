@@ -2,10 +2,9 @@
 
 <!-- Source
   - Gif : https://storyset.com
-  - Badge Markdown : https://github.com/Ileriayo/markdown-badges
-  - Stats Github/Langages les plus utilisés/Dépôts Épinglés : https://github.com/anuraghazra/github-readme-stats
-  - Trophée profil Github : https://github.com/ryo-ma/github-profile-trophy
-  - Compteur de visiteur : https://flagcounter.com
+  - Markdown badge : https://github.com/Ileriayo/markdown-badges
+  - Stats Github/Most used languages/Pinned repo : https://github.com/stats-organization/github-stats-extended
+  - Visitor counter : https://github.com/ChanMeng666/github-visitor-counter
   - Emoji : https://emojipedia.org
 -->
 
