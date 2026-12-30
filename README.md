@@ -30,7 +30,7 @@
   - 😉 Or coding them.
   - 🖥️ Currently my personal project is a survival RPG built using Unreal Engine.
   - 👨‍💻 Most of my projects are available on Github.
-  - 📝 Checkout my <a href="https://drive.google.com/file/d/1v7Dg21SVul3Kdfn3tlQMKIYJu7XL4L2B/view?usp=drive_link">resume</a>.
+  - 📝 Checkout my <a href="Resume.pdf">resume</a>.
   - 🎯 When I am free, I do archery.
   <br>
  
