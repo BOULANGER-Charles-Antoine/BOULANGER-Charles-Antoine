@@ -4,7 +4,7 @@
   - Gif : https://storyset.com
   - Markdown badge : https://github.com/Ileriayo/markdown-badges
   - Stats Github/Most used languages/Pinned repo : https://github.com/stats-organization/github-stats-extended
-  - Visitor counter : https://flagcounter.com
+  - Visitor counter : https://github.com/ChanMeng666/github-visitor-counter
   - Emoji : https://emojipedia.org
 -->
 
@@ -100,5 +100,5 @@
 
 <!-- Visitor counter -->
 <div align="center">
-  <a href="https://info.flagcounter.com/cTYH"><img src="[https://s05.flagcounter.com](https://github.com/BOULANGER-Charles-Antoine/countxl/cTYH/bg_FFFFFF/txt_000000/border_CCCCCC/columns_3/maxflags_15/viewers_0/labels_1/pageviews_1/flags_0/percent_0/" alt="Flag Counter" border="0"></a>
+  <img src="https://github-visitor-counter-tau.vercel.app/api?username=BOULANGER-Charles-Antoine&theme=github_dark&displayMode=topCountries&showlabels=true&size=large&columns=5&maxflags=30" alt="Visitor Counter">
 </div>
