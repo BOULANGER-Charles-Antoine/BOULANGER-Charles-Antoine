@@ -43,9 +43,9 @@
   ![Unreal Engine](https://img.shields.io/badge/unrealengine-★★★★-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white)
   
   ![C](https://img.shields.io/badge/c-★★★★-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-  ![C#](https://img.shields.io/badge/c%23-★★-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
   ![C++](https://img.shields.io/badge/c++-★★★★-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
   
+  ![C#](https://img.shields.io/badge/c%23-★★-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
   ![Java](https://img.shields.io/badge/java-★★★-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
   ![Python](https://img.shields.io/badge/python-★-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 
@@ -66,18 +66,20 @@
   ![Microsoft PowerPoint](https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?style=flat&logo=microsoft-powerpoint&logoColor=white)
 
   ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=flat&logo=jira&logoColor=white)
+  
   ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat&logo=notion&logoColor=white)
   ![Obsidian](https://img.shields.io/badge/Obsidian-%23483699.svg?style=flat&logo=obsidian&logoColor=white)
 
 ---
 
-## 📝 IDEs / Editors / Game Engines
+## 📝 IDEs / Editors
 
   ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=flat&logo=visual-studio&logoColor=white)
   ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=flat&logo=visual-studio-code&logoColor=white)
   
   ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?style=flat&logo=intellij-idea&logoColor=white)
   ![Rider](https://img.shields.io/badge/Rider-000000.svg?style=flat&logo=Rider&logoColor=white&color=black&labelColor=crimson)
+  ![CLion](https://img.shields.io/badge/CLion-%23000.svg?style=flat&logo=clion&logoColor=white)
 
 ---
 
