@@ -85,19 +85,75 @@
 ## 📈 Statistiques Github
 
 <!-- Favorite languages and Github stats -->
-![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=BOULANGER-Charles-Antoine&show_icons=true&theme=dark_github)
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=BOULANGER-Charles-Antoine&show_icons=true&theme=dark_github)
+<div align="center">
+  <a>
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api?username=BOULANGER-Charles-Antoine&include_all_commits=true&rank_icon=github&theme=dark_github"
+      media="(prefers-color-scheme: dark)"
+    />
+    <img height="200" align="center" src="https://github-stats-extended.vercel.app/api?username=BOULANGER-Charles-Antoine&theme=light_github" />
+  </picture>
+</a>
+<a href="https://github-stats-extended.vercel.app/api/top-langs?username=BOULANGER-Charles-Antoine&layout=compact&langs_count=8&card_width=320">
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api/top-langs?username=BOULANGER-Charles-Antoine&layout=compact&langs_count=8&card_width=320&theme=dark_github"
+      media="(prefers-color-scheme: dark)"
+    />
+    <img height="200" align="center" src="https://github-stats-extended.vercel.app/api/top-langs?username=BOULANGER-Charles-Antoine&layout=normal&langs_count=16&card_width=320&theme=light_github" />
+  </picture>
+</a>
+</div>
+
+<!-- ![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=BOULANGER-Charles-Antoine&show_icons=true&theme=dark_github)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=BOULANGER-Charles-Antoine&show_icons=true&theme=dark_github) -->
 <!-- [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=BOULANGER-Charles-Antoine&show=contributions,all_time_contribs,reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_authored,prs_commented,prs_reviewed,issues_authored,issues_commented)](https://github.com/stats-organization/github-stats-extended) -->
 
 ---
 
 <!-- Pinned repository -->
-![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=BOULANGER-Charles-Antoine&repo=Need_For_Ski&show_icons=true&theme=dark_github)
-![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=BOULANGER-Charles-Antoine&repo=Cryptage_SDES&show_icons=true&theme=dark_github)
+<div align="center">
+  <a href="Need_For_Ski">
+    <picture>
+      <source
+        srcset="https://github-stats-extended.vercel.app/api/pin/?username=BOULANGER-Charles-Antoine&repo=Need_For_Ski&theme=dark_github_repocard"
+        media="(prefers-color-scheme: dark)"
+      />
+      <img
+        align="center"
+        src="https://github-stats-extended.vercel.app/api/pin/?username=BOULANGER-Charles-Antoine&repo=Need_For_Ski&theme=light_github_repocard"
+      />
+    </picture>
+  </a>
+  <a href="Cryptage_SDES">
+    <picture>
+      <source
+        srcset="https://github-stats-extended.vercel.app/api/pin/?username=BOULANGER-Charles-Antoine&repo=Cryptage_SDES&theme=dark_github_repocard"
+        media="(prefers-color-scheme: dark)"
+      />
+      <img
+        align="center"
+        src="https://github-stats-extended.vercel.app/api/pin/?username=BOULANGER-Charles-Antoine&repo=Cryptage_SDES&theme=light_github_repocard"
+      />
+    </picture>
+  </a>
+  <br><br>
+  <a href="Spider-Solitaire">
+    <picture>
+      <source
+        srcset="https://github-stats-extended.vercel.app/api/pin/?username=BOULANGER-Charles-Antoine&repo=Spider-Solitaire&theme=dark_github_repocard"
+        media="(prefers-color-scheme: dark)"
+      />
+      <img
+        align="center"
+        src="https://github-stats-extended.vercel.app/api/pin/?username=BOULANGER-Charles-Antoine&repo=Spider-Solitaire&theme=light_github_repocard"
+      />
+    </picture>
+  </a>
+</div>
 
-![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=BOULANGER-Charles-Antoine&repo=Spider-Solitaire&show_icons=true&theme=dark_github)
-
- ---
+---
 
 <!-- Compteur de visiteur -->
 <div align="center">
