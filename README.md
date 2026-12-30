@@ -91,6 +91,7 @@
 
 ---
 
+<!-- Pinned repository -->
 ![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=BOULANGER-Charles-Antoine&repo=Need_For_Ski&show_icons=true&theme=dark_github)
 ![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=BOULANGER-Charles-Antoine&repo=Cryptage_SDES&show_icons=true&theme=dark_github)
 
