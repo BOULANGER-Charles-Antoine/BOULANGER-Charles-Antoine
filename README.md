@@ -3,8 +3,7 @@
 <!-- Source
   - Gif : https://storyset.com
   - Markdown badge : https://github.com/Ileriayo/markdown-badges
-  - Stats Github/Most used languages/Pinned repo : https://github.com/anuraghazra/github-readme-stats
-  - Github profile trophy : https://github.com/ryo-ma/github-profile-trophy
+  - Stats Github/Most used languages/Pinned repo : https://github.com/stats-organization/github-stats-extended
   - Visitor counter : https://flagcounter.com
   - Emoji : https://emojipedia.org
 -->
@@ -85,30 +84,21 @@
 
 ## 📈 Github Statistics
 
-  <div align="center">
-    <!-- Favorite languages and Github stats -->
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BOULANGER-Charles-Antoine&theme=discord_old_blurple">
-    &emsp;
-    <img src="https://github-readme-stats.vercel.app/api?username=BOULANGER-Charles-Antoine&count_private=true&show_icons=true&theme=discord_old_blurple"> <br><br>
-    <!-- Pinned Repositories -->
-    <a href="https://github.com/BOULANGER-Charles-Antoine/Need_For_Ski">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=BOULANGER-Charles-Antoine&repo=Need_For_Ski&theme=discord_old_blurple&show_owner=true" />
-    </a>
-    &emsp;
-    <a href="https://github.com/BOULANGER-Charles-Antoine/Cryptage_SDES">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=BOULANGER-Charles-Antoine&repo=Cryptage_SDES&theme=discord_old_blurple&show_owner=true" />
-    </a><br>
-    <!--<a href="https://github.com/BOULANGER-Charles-Antoine/Whiteout">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=BOULANGER-Charles-Antoine&repo=Whiteout&theme=discord_old_blurple&show_owner=true" />
-    </a>-->
-    &emsp;
-    <a href="https://github.com/BOULANGER-Charles-Antoine/Spider-Solitaire">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=BOULANGER-Charles-Antoine&repo=Spider-Solitaire&theme=discord_old_blurple&show_owner=true" />
-    </a><br>
-  </div>
+<!-- Favorite languages and Github stats -->
+![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=BOULANGER-Charles-Antoine&show_icons=true&theme=dark_github)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=BOULANGER-Charles-Antoine&show_icons=true&theme=dark_github)
+<!-- [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=BOULANGER-Charles-Antoine&show=contributions,all_time_contribs,reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_authored,prs_commented,prs_reviewed,issues_authored,issues_commented)](https://github.com/stats-organization/github-stats-extended) -->
+
+---
+
+![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=BOULANGER-Charles-Antoine&repo=Need_For_Ski&show_icons=true&theme=dark_github)
+![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=BOULANGER-Charles-Antoine&repo=Cryptage_SDES&show_icons=true&theme=dark_github)
+
+![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=BOULANGER-Charles-Antoine&repo=Spider-Solitaire&show_icons=true&theme=dark_github)
 
  ---
 
 <!-- Visitor counter -->
 <div align="center">
+  <a href="https://info.flagcounter.com/cTYH"><img src="[https://s05.flagcounter.com](https://github.com/BOULANGER-Charles-Antoine/countxl/cTYH/bg_FFFFFF/txt_000000/border_CCCCCC/columns_3/maxflags_15/viewers_0/labels_1/pageviews_1/flags_0/percent_0/" alt="Flag Counter" border="0"></a>
 </div>
